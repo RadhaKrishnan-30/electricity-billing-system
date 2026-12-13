@@ -52,10 +52,10 @@ The bill adds a Rs. 50 fixed charge and 5% tax on the energy charge. Consumption
 
 | Source file | Responsibility | Suggested contributor |
 | --- | --- | --- |
-| `main.c` | Main menu and validated keyboard input | Team member 1 |
-| `consumer.c` | Consumer registration, lookup, listing, and consumer file | Team member 2 |
-| `reading.c` | Monthly meter readings and unit calculation | Team member 3 |
-| `billing.c` | Tariff calculations, bill file, and monthly reports | Team member 4 |
+| `main.c` | Main menu and validated keyboard input | Shangib |
+| `consumer.c` | Consumer registration, lookup, listing, and consumer file | Radha krishnan |
+| `reading.c` | Monthly meter readings and unit calculation | Mithun ashwin |
+| `billing.c` | Tariff calculations, bill file, and monthly reports | Rithish|
 
 The four source modules divide the work into menu/input, consumer records, meter readings, and billing/reporting.
 
