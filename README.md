@@ -80,8 +80,5 @@ The application creates `consumers.dat`, `readings.dat`, and `bills.dat` in the 
 - [Project presentation](docs/Electricity_Bill_System_Presentation.pptx)
 - [Flowchart image](docs/flowchart.png) and [flowchart source](docs/flowchart.md)
 
-`sample_output.txt` is an illustrative transcript, not a captured program run.
 
-## GitHub Pages
 
-The `docs/index.html` file contains the project overview for GitHub Pages. To publish it, open **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/docs`, then save.
