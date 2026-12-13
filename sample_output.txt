@@ -1,0 +1,60 @@
+ILLUSTRATIVE SAMPLE OUTPUT - run the program locally to capture the final demo
+
+Loaded 0 consumer record(s).
+
+============================================
+ ELECTRICITY BILL SYSTEM
+============================================
+1. Register consumer
+2. List consumers
+3. Record monthly meter reading
+4. Generate electricity bill
+5. Monthly billing and high-consumption report
+0. Exit
+Select an option: 1
+Consumer name: Asha Kumar
+Address: 12 Lake Road
+Phone number: 9876543210
+Meter type: 1. Digital  2. Conventional
+Select meter type: 1
+Meter ID: DGT-10001
+Consumer registered. Consumer ID: 1001
+
+Select an option: 3
+Consumer ID: 1001
+Billing month (1-12): 10
+Billing year: 2026
+Initial previous meter reading: 1200
+Current meter reading: 1750
+Reading saved: 550.00 units for consumer 1001, 10/2026.
+
+Select an option: 4
+Consumer ID: 1001
+Billing month (1-12): 10
+Billing year: 2026
+
+-------------- ELECTRICITY BILL --------------
+Consumer       : Asha Kumar (ID 1001)
+Billing period : 10/2026
+Units used     : 550.00 kWh
+Energy charge  : Rs. 1750.00
+Fixed charge   : Rs. 50.00
+Tax (5%)       : Rs. 87.50
+Total payable  : Rs. 1887.50
+Notice         : High consumption (over 500 kWh)
+------------------------------------------------
+
+Select an option: 5
+Report month (1-12): 10
+Report year: 2026
+
+MONTHLY BILLING REPORT - 10/2026
+ID     Consumer name                   Units      Amount       Flag
+------ ------------------------------ ---------- ------------ ----------------
+1001   Asha Kumar                      550.00     Rs. 1887.50  HIGH CONSUMPTION
+
+Bills listed: 1    Total billed: Rs. 1887.50
+High-consumption consumers (over 500 kWh): 1
+
+Select an option: 0
+Program closed.
