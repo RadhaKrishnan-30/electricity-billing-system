@@ -75,8 +75,8 @@ The application creates `consumers.dat`, `readings.dat`, and `bills.dat` in the 
 
 ## Project documents
 
-- [Project report (PDF)](Project13_Report.pdf)
-- [Editable report (DOCX)](Project13_Report.docx)
+- [Project report (PDF)](docs/Project13_Report_Final.pdf)
+- [Editable report (DOCX)](docs/Project13_Report (1).docx)
 - [Project presentation](docs/Electricity_Bill_System_Presentation.pptx)
 - [Flowchart image](docs/flowchart.png) and [flowchart source](docs/flowchart.md)
 
