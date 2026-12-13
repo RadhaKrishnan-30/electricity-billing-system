@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Electricity Bill System</title>
+  <style>
+    :root { color-scheme: light; --ink: #192b35; --blue: #1e6681; --pale: #eaf4f6; --line: #d5e1e4; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.6 "Segoe UI", Arial, sans-serif; color: var(--ink); background: #f6f9fa; }
+    header { padding: 54px 24px; color: white; background: linear-gradient(135deg, #123b50, #197391); }
+    main { width: min(960px, 92vw); margin: 30px auto 60px; }
+    h1 { max-width: 800px; margin: 0 auto; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; }
+    header p, header h1 { max-width: 800px; margin-left: auto; margin-right: auto; }
+    header p { color: #e1f2f6; font-size: 1.12rem; }
+    section { margin: 20px 0; padding: 24px; border: 1px solid var(--line); border-radius: 14px; background: white; }
+    h2 { margin-top: 0; color: var(--blue); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(210px,1fr)); gap: 12px; }
+    .card { padding: 16px; border-radius: 10px; background: var(--pale); }
+    code { padding: 2px 5px; border-radius: 4px; background: #edf1f2; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: 10px; border-bottom: 1px solid var(--line); text-align: left; }
+    th { color: #123b50; background: var(--pale); }
+    footer { padding: 24px; text-align: center; color: #526872; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Electricity Bill System</h1>
+    <p>A C mini-project that records consumer meter readings, calculates monthly consumption, prepares slab-based bills, and highlights high usage.</p>
+  </header>
+  <main>
+    <section>
+      <h2>What the program does</h2>
+      <div class="grid">
+        <div class="card"><strong>Consumers</strong><br>Register and list digital or conventional meter accounts.</div>
+        <div class="card"><strong>Readings</strong><br>Store monthly readings and calculate units from the previous value.</div>
+        <div class="card"><strong>Billing</strong><br>Apply progressive sample tariff slabs, fixed charge, and tax.</div>
+        <div class="card"><strong>Reports</strong><br>Review monthly bills and flag usage above 500 kWh.</div>
+      </div>
+    </section>
+    <section>
+      <h2>Sample tariff</h2>
+      <table>
+        <thead><tr><th>Monthly units</th><th>Rate per unit</th></tr></thead>
+        <tbody>
+          <tr><td>First 100 kWh</td><td>Rs. 1.50</td></tr>
+          <tr><td>Next 200 kWh</td><td>Rs. 2.50</td></tr>
+          <tr><td>Next 200 kWh, through 500</td><td>Rs. 4.00</td></tr>
+          <tr><td>Above 500 kWh</td><td>Rs. 6.00</td></tr>
+        </tbody>
+      </table>
+      <p>Academic demonstration values only. The program adds a Rs. 50 fixed charge and 5% tax on the energy charge.</p>
+    </section>
+    <section>
+      <h2>Source modules</h2>
+      <p><code>src/main.c</code> handles the menu; <code>src/consumer.c</code> manages consumer records; <code>src/reading.c</code> records meter readings; <code>src/billing.c</code> calculates bills and reports. <code>src/common.h</code> contains the shared structures and declarations.</p>
+      <p>Build with: <code>gcc -std=c11 -Wall -Wextra -pedantic src/main.c src/consumer.c src/reading.c src/billing.c -o electricity_bill_system</code></p>
+    </section>
+    <section>
+      <h2>Project files</h2>
+      <ul>
+        <li><a href="Project13_Report.pdf">Project report</a></li>
+        <li><a href="Electricity_Bill_System_Presentation.pptx">Project presentation</a></li>
+        <li><a href="flowchart.png">System flowchart</a></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Team and repository</h2>
+      <p>Shared repository: <a href="https://github.com/RadhaKrishnan-30/electricity-billing-system">RadhaKrishnan-30/electricity-billing-system</a>. Add the live Pages URL after publishing this folder. Each member should commit and explain their own module.</p>
+    </section>
+  </main>
+  <footer>Project 13 · C Programming Mini Project</footer>
+</body>
+</html>
